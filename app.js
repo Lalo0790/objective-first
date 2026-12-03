@@ -1,5 +1,5 @@
 import * as db from './db.js?v=1';
-import { SKILLS, SLOTS, planInfo, weekStart, weekEnd, reviewDate, weekOf, weekMeta, exercisesOf, findExercise, addDays, todayISO, diffDays, ROADMAP } from './plan.js?v=1';
+import { SKILLS, SLOTS, planInfo, weekStart, weekEnd, reviewDate, weekOf, weekMeta, exercisesOf, findExercise, addDays, todayISO, diffDays, ROADMAP } from './plan.js?v=2';
 import { renderTask, bindTask, allItems } from './tasks.js?v=2';
 import { $, $$, esc, toast, icons, fmtDate, fmtGrade, wordCount } from './ui.js?v=2';
 
